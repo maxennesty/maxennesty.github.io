@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>许昌农村大棚歌舞团_乡村演出节目单_大棚歌舞团演出资讯</title>
+<meta name="description" content="许昌农村大棚歌舞团是一支扎根乡镇的红白喜事与节庆演出团体，页面提供节目单、演出档期、村镇巡演动态、演员阵容、观众评论与常见问答，适合想约演出的乡亲与关注乡村文艺的人查看。">
+<meta name="keywords" content="乡村演出节目单,红白喜事演出,村镇巡演,豫剧小品,大棚舞台">
+<style>
+  :root{
+    --red:#b3261e;
+    --red-deep:#8c1a14;
+    --gold:#d99a2b;
+    --gold-soft:#f6e3bd;
+    --ink:#241d18;
+    --ink-2:#4a3f36;
+    --ink-3:#78695c;
+    --line:#e2d7c8;
+    --bg:#fdf8f0;
+    --bg-2:#f6ece0;
+    --panel:#ffffff;
+    --green:#3f6b3a;
+    --shadow:0 2px 10px rgba(70,45,20,.08);
+    --shadow-lg:0 10px 30px rgba(70,45,20,.13);
+    --r:12px;
+    --r-sm:8px;
+    --head-h:64px;
+    --notice-h:40px;
+    --maxw:1300px;
+    --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);
+    font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.2px}
+  p{margin:0 0 .8em}
+  ul,ol{margin:0 0 .8em;padding-left:1.15em}
+  li{margin:.2em 0}
+  button{font-family:inherit}
+
+  /* ===== 吸顶公告条 ===== */
+  .notice{
+    position:sticky;top:0;z-index:60;height:var(--notice-h);
+    background:linear-gradient(90deg,var(--red-deep),var(--red) 55%,#c2352c);
+    color:#ffe9c9;display:flex;align-items:center;overflow:hidden;
+  }
+  .notice-in{
+    width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;
+    display:flex;align-items:center;gap:10px;font-size:13.5px;
+  }
+  .notice-tag{
+    flex:none;background:var(--gold);color:#4a2000;font-weight:800;
+    padding:1px 8px;border-radius:99px;font-size:12px;letter-spacing:.5px;
+  }
+  .notice-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.2px}
+  .notice-text b{color:#fff}
+  .notice-link{margin-left:auto;flex:none;color:#ffe9c9;border-bottom:1px dashed #ffd79b;font-size:12.5px}
+
+  /* ===== 页头 ===== */
+  header.site{
+    position:sticky;top:var(--notice-h);z-index:55;
+    background:rgba(253,248,240,.96);backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(255,255,255,.6) inset;
+  }
+  .head-in{
+    max-width:var(--maxw);margin:0 auto;padding:0 20px;height:var(--head-h);
+    display:flex;align-items:center;gap:20px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;flex:none}
+  .brand svg{width:38px;height:38px;flex:none}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{font-size:17.5px;font-weight:900;letter-spacing:.5px;color:var(--ink)}
+  .brand-sub{font-size:11px;color:var(--ink-3);letter-spacing:2px}
+  nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+  nav.main a{
+    padding:6px 11px;border-radius:99px;font-size:14px;color:var(--ink-2);
+    font-weight:600;transition:.15s;white-space:nowrap;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--bg-2);color:var(--red-deep);outline:none}
+  .head-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+  .search{position:relative;display:flex;align-items:center}
+  .search input{
+    width:190px;height:34px;border:1px solid var(--line);background:#fff;
+    border-radius:99px;padding:0 34px 0 13px;font-size:13.5px;color:var(--ink);
+    outline:none;transition:.2s;
+  }
+  .search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,154,43,.18);width:220px}
+  .search button{
+    position:absolute;right:4px;top:4px;width:26px;height:26px;border:0;border-radius:50%;
+    background:var(--red);color:#fff;cursor:pointer;display:grid;place-items:center;font-size:13px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    padding:8px 18px;border-radius:99px;font-weight:700;font-size:14px;
+    border:1px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap;
+  }
+  .btn-primary{background:var(--red);color:#fff;box-shadow:0 3px 10px rgba(179,38,30,.28)}
+  .btn-primary:hover{background:var(--red-deep)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--red-deep)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* 搜索提示 */
+  .search-feedback{
+    position:absolute;top:42px;right:0;width:300px;background:#fff;border:1px solid var(--line);
+    border-radius:var(--r-sm);box-shadow:var(--shadow-lg);padding:10px 12px;font-size:13px;
+    color:var(--ink-2);display:none;z-index:70;
+  }
+  .search-feedback.show{display:block}
+  .search-feedback strong{color:var(--red-deep)}
+  .search-feedback .hit{display:block;padding:5px 6px;border-radius:6px;color:var(--ink-2)}
+  .search-feedback .hit:hover{background:var(--bg-2)}
+
+  /* ===== 容器 / 布局 ===== */
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .layout{
+    display:grid;grid-template-columns:180px minmax(0,1fr) 260px;
+    gap:26px;padding:26px 0 40px;align-items:start;
+  }
+  section[id],div[id].anchor{scroll-margin-top:calc(var(--notice-h) + var(--head-h) + 12px)}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    position:relative;overflow:hidden;background:
+      radial-gradient(1200px 300px at 85% -10%,rgba(217,154,43,.28),transparent 65%),
+      linear-gradient(160deg,#7d150f,#a8261d 48%,#b83127);
+    color:#fff5e2;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+    background-size:22px 22px;opacity:.5;
+  }
+  .hero-in{
+    position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:44px 20px 40px;
+    display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px;align-items:center;
+  }
+  .hero .kicker{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,233,201,.4);
+    padding:4px 12px;border-radius:99px;color:#ffe9c9;margin-bottom:16px;
+  }
+  .hero h1{
+    font-size:clamp(28px,4.4vw,46px);line-height:1.18;letter-spacing:1px;
+    text-shadow:0 3px 18px rgba(60,10,5,.4);
+  }
+  .hero h1 span{color:var(--gold-soft);display:block;font-size:.42em;letter-spacing:4px;margin-top:10px;font-weight:700}
+  .hero p.lead{
+    margin:16px 0 22px;font-size:15.5px;line-height:1.85;color:#ffe7c8;max-width:36em;
+  }
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,233,201,.45);color:#fff5e2}
+  .hero .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+  .hero-stats{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
+  .hero-stats div{display:flex;flex-direction:column}
+  .hero-stats b{font-size:22px;color:var(--gold-soft);font-weight:900;line-height:1.2}
+  .hero-stats small{font-size:12px;color:#f3cd9c;letter-spacing:1px}
+
+  /* 首屏视觉：大棚舞台 SVG 场景 */
+  .stage-art{
+    position:relative;border-radius:18px;overflow:hidden;
+    border:1px solid rgba(255,233,201,.3);box-shadow:0 18px 48px rgba(40,5,0,.45);
+    background:#4a1008;
+  }
+  .stage-art svg{display:block;width:100%;height:auto}
+  .stage-art .badge{
+    position:absolute;left:12px;bottom:12px;background:rgba(30,8,4,.72);
+    border:1px solid rgba(255,233,201,.35);color:#ffe9c9;font-size:12px;
+    padding:5px 10px;border-radius:99px;letter-spacing:.5px;backdrop-filter:blur(3px);
+  }
+
+  /* ===== 左侧频道栏 ===== */
+  .channel-bar{position:sticky;top:calc(var(--notice-h) + var(--head-h) + 16px)}
+  .panel{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+    box-shadow:var(--shadow);
+  }
+  .panel-h{
+    padding:12px 16px;border-bottom:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+  }
+  .panel-h h2{font-size:14.5px;letter-spacing:.5px;color:var(--ink)}
+  .panel-h .dot{width:7px;height:7px;border-radius:50%;background:var(--red);flex:none}
+  .panel-h .sub{font-size:11.5px;color:var(--ink-3);font-weight:400}
+  .channel-list{list-style:none;margin:0;padding:8px}
+  .channel-list a{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    padding:8px 10px;border-radius:var(--r-sm);font-size:13.8px;color:var(--ink-2);
+    font-weight:600;transition:.14s;
+  }
+  .channel-list a:hover{background:var(--bg-2);color:var(--red-deep)}
+  .channel-list .cnt{font-size:11px;color:var(--ink-3);font-weight:500;background:var(--bg-2);border-radius:99px;padding:0 7px}
+
+  /* ===== 主栏通用 ===== */
+  .main-col{min-width:0;display:flex;flex-direction:column;gap:26px}
+  .block{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+    box-shadow:var(--shadow);padding:22px 24px;
+  }
+  .block-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+  .block-hd h2{font-size:20px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+  .block-hd h2::before{content:"";width:5px;height:20px;border-radius:3px;background:linear-gradient(var(--red),var(--gold));flex:none}
+  .block-hd .desc{font-size:13px;color:var(--ink-3);margin-top:2px}
+  .block-hd .more{font-size:13px;color:var(--red-deep);font-weight:700;white-space:nowrap}
+  .block-hd .more:hover{text-decoration:underline}
+
+  /* 概览 */
+  .overview p{font-size:14.6px;color:var(--ink-2);line-height:1.95}
+  .overview .facts{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px;
+  }
+  .fact{background:var(--bg-2);border-radius:var(--r-sm);padding:10px 12px;border:1px solid #efe1cc}
+  .fact b{display:block;font-size:16px;color:var(--red-deep)}
+  .fact small{font-size:12px;color:var(--ink-3)}
+
+  /* 精选卡片 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .card{
+    border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;
+    display:flex;flex-direction:column;transition:.2s;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#e8cfa4}
+  .card .thumb{position:relative;aspect-ratio:4/3;background:var(--bg-2)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover}
+  .card .type{
+    position:absolute;left:8px;top:8px;background:rgba(140,26,20,.9);color:#ffe9c9;
+    font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:99px;letter-spacing:.5px;
+  }
+  .card .heat{
+    position:absolute;right:8px;bottom:8px;background:rgba(30,8,4,.72);color:#ffd79b;
+    font-size:11px;padding:2px 8px;border-radius:99px;
+  }
+  .card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card h3{font-size:15px;line-height:1.4;color:var(--ink)}
+  .card .point{font-size:13px;color:var(--ink-3);line-height:1.7;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:5px}
+  .tag{
+    font-size:11.5px;color:var(--red-deep);background:#fbeceb;border:1px solid #f2d3d0;
+    border-radius:99px;padding:0 8px;line-height:1.7;white-space:nowrap;
+  }
+  .tag.green{color:var(--green);background:#eaf2e7;border-color:#cfe1c9}
+  .tag.gold{color:#8a5c07;background:#fdf1d9;border-color:#f2dfb6}
+
+  /* 动态列表 */
+  .news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+  .news-list li{
+    display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;
+    padding:11px 2px;border-bottom:1px dashed var(--line);
+  }
+  .news-list li:last-child{border-bottom:0}
+  .news-list .date{
+    font-size:12px;font-weight:700;color:var(--red-deep);background:var(--bg-2);
+    border-radius:var(--r-sm);text-align:center;padding:4px 0;line-height:1.25;
+  }
+  .news-list .date small{display:block;font-weight:500;color:var(--ink-3);font-size:10.5px}
+  .news-list .t{font-size:14.3px;font-weight:700;color:var(--ink)}
+  .news-list .t:hover{color:var(--red-deep)}
+  .news-list .s{font-size:12.8px;color:var(--ink-3);display:block;margin-top:1px}
+  .news-list .pill{font-size:11.5px;color:var(--ink-3);border:1px solid var(--line);border-radius:99px;padding:1px 9px;white-space:nowrap}
+
+  /* 分类入口 + 筛选 */
+  .filter-note{font-size:12.8px;color:var(--ink-3);margin-bottom:12px}
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .cat-btn{
+    display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;
+    border:1px solid var(--line);background:#fff;border-radius:var(--r-sm);padding:11px 13px;
+    transition:.16s;color:var(--ink);
+  }
+  .cat-btn b{font-size:14.3px;font-weight:800}
+  .cat-btn small{font-size:12px;color:var(--ink-3)}
+  .cat-btn:hover{border-color:var(--gold);background:var(--bg-2)}
+  .cat-btn[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 4px 12px rgba(179,38,30,.25)}
+  .cat-btn[aria-pressed="true"] small{color:#ffe0c0}
+  .filter-result{margin-top:14px;font-size:13.5px;color:var(--ink-2);background:var(--bg-2);border:1px dashed #e6d2b4;border-radius:var(--r-sm);padding:10px 13px}
+  .filter-result b{color:var(--red-deep)}
+
+  /* 深度解析 */
+  .deep h3{font-size:16px;margin:18px 0 8px;color:var(--red-deep);display:flex;align-items:center;gap:8px}
+  .deep h3:first-child{margin-top:0}
+  .deep h3::before{content:"";width:6px;height:6px;background:var(--gold);border-radius:50%;flex:none}
+  .deep p{font-size:14.4px;color:var(--ink-2);line-height:1.95}
+  .deep ul{font-size:14.2px;color:var(--ink-2)}
+  .deep li b{color:var(--ink)}
+
+  /* 体验指南：步骤 */
+  .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:s}
+  .steps li{
+    display:grid;grid-template-columns:34px minmax(0,1fr);gap:13px;align-items:start;
+    background:var(--bg-2);border:1px solid #efe1cc;border-radius:var(--r-sm);padding:13px 15px;
+  }
+  .steps .no{
+    counter-increment:s;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    background:var(--red);color:#fff;font-weight:900;font-size:14px;box-shadow:0 3px 8px rgba(179,38,30,.28);
+  }
+  .steps .no::before{content:counter(s)}
+  .steps b{display:block;font-size:14.4px;margin-bottom:2px}
+  .steps span{font-size:13.3px;color:var(--ink-3);line-height:1.75}
+
+  /* FAQ */
+  details.faq{
+    border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;margin-bottom:9px;overflow:hidden;
+  }
+  details.faq[open]{border-color:#e8cfa4;box-shadow:var(--shadow)}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:12px 15px;font-size:14.3px;font-weight:700;color:var(--ink);
+    display:flex;align-items:center;gap:10px;position:relative;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::before{
+    content:"?";flex:none;width:20px;height:20px;border-radius:50%;background:var(--gold-soft);
+    color:#8a5c07;font-size:12.5px;font-weight:900;display:grid;place-items:center;
+  }
+  details.faq summary::after{
+    content:"+";margin-left:auto;color:var(--ink-3);font-weight:900;font-size:16px;line-height:1;
+  }
+  details.faq[open] summary::after{content:"–"}
+  details.faq .ans{padding:0 15px 14px 45px;font-size:13.6px;color:var(--ink-2);line-height:1.85}
+
+  /* 评论 */
+  .comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .cmt{
+    background:var(--bg-2);border:1px solid #efe1cc;border-radius:var(--r-sm);padding:12px 14px;
+    display:flex;flex-direction:column;gap:6px;
+  }
+  .cmt .who{display:flex;align-items:center;gap:8px}
+  .cmt .av{
+    width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+    font-size:12px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--red),#d1654a);
+  }
+  .cmt .nm{font-size:13px;font-weight:700;color:var(--ink)}
+  .cmt .st{font-size:11px;color:var(--gold);letter-spacing:1px;margin-left:auto}
+  .cmt p{font-size:13.2px;color:var(--ink-2);line-height:1.8;margin:0}
+
+  /* 资讯 */
+  .infos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+  .info{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .info img{width:100%;height:130px;object-fit:cover}
+  .info .ib{padding:11px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .info .d{font-size:11.5px;color:var(--ink-3);letter-spacing:.5px}
+  .info h3{font-size:14.4px;line-height:1.45}
+  .info p{font-size:12.9px;color:var(--ink-3);line-height:1.7;margin:0}
+
+  /* 相关推荐 标签索引 */
+  .rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+  .rel-tags a{
+    font-size:13.2px;font-weight:600;color:var(--ink-2);border:1px solid var(--line);
+    background:#fff;border-radius:99px;padding:6px 14px;transition:.16s;
+  }
+  .rel-tags a:hover{border-color:var(--gold);background:var(--bg-2);color:var(--red-deep)}
+  .rel-tags a span{color:var(--ink-3);font-weight:500;font-size:11.5px;margin-left:5px}
+
+  /* 榜单 */
+  .rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+  .rank li{
+    display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:11px;align-items:center;
+    padding:9px 4px;border-bottom:1px dashed var(--line);
+  }
+  .rank li:last-child{border-bottom:0}
+  .rank .rk{
+    width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-size:12.5px;font-weight:900;
+    background:var(--bg-2);color:var(--ink-3);
+  }
+  .rank li:nth-child(1) .rk{background:var(--red);color:#fff}
+  .rank li:nth-child(2) .rk{background:var(--gold);color:#4a2000}
+  .rank li:nth-child(3) .rk{background:#e8c79a;color:#6b3d00}
+  .rank .nm{font-size:14px;font-weight:700}
+  .rank .mt{font-size:11.8px;color:var(--ink-3);display:block;font-weight:400}
+  .rank .sc{font-size:12.5px;font-weight:800;color:var(--red-deep);white-space:nowrap}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #eadcc6;display:flex;flex-direction:column;gap:16px}
+  .timeline li{position:relative}
+  .timeline li::before{
+    content:"";position:absolute;left:-25px;top:5px;width:10px;height:10px;border-radius:50%;
+    background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 2px #eadcc6;
+  }
+  .timeline .ym{font-size:12px;font-weight:800;color:var(--red-deep);letter-spacing:.5px}
+  .timeline b{display:block;font-size:14.2px;margin:1px 0 2px}
+  .timeline span{font-size:13px;color:var(--ink-3);line-height:1.75}
+
+  /* ===== 右侧栏 ===== */
+  .side{position:sticky;top:calc(var(--notice-h) + var(--head-h) + 16px);display:flex;flex-direction:column;gap:18px}
+  .side .panel-body{padding:12px 14px}
+  .hot-list{list-style:none;margin:0;padding:0;counter-reset:h}
+  .hot-list li{
+    display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;align-items:start;
+    padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.4px;color:var(--ink-2);
+  }
+  .hot-list li:last-child{border-bottom:0}
+  .hot-list li::before{
+    counter-increment:h;content:counter(h);font-size:11.5px;font-weight:900;color:var(--ink-3);
+    background:var(--bg-2);border-radius:5px;text-align:center;line-height:18px;height:18px;
+  }
+  .hot-list li:nth-child(-n+3)::before{background:var(--red);color:#fff}
+  .hot-list a:hover{color:var(--red-deep)}
+  .side .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+  .side .kv:last-child{border-bottom:0}
+  .side .kv b{color:var(--red-deep)}
+  .side .note{font-size:12px;color:var(--ink-3);line-height:1.7;padding:10px 14px;background:var(--bg-2);border-top:1px solid var(--line)}
+
+  /* ===== 页尾 ===== */
+  footer.site{
+    background:#2a1a12;color:#d8c8b6;margin-top:10px;
+  }
+  .foot-in{max-width:var(--maxw);margin:0 auto;padding:40px 20px 22px}
+  .foot-top{display:grid;grid-template-columns:1.3fr 2fr;gap:34px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot-brand{display:flex;flex-direction:column;gap:10px}
+  .foot-brand .brand-name{color:#fff}
+  .foot-brand .brand-sub{color:#b39c86}
+  .foot-brand p{font-size:13px;color:#b39c86;line-height:1.8;margin:0;max-width:32em}
+  .foot-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .foot-cols h4{font-size:13.5px;color:#ffe9c9;letter-spacing:1px;margin-bottom:10px}
+  .foot-cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .foot-cols a{font-size:12.8px;color:#b39c86}
+  .foot-cols a:hover{color:#ffe9c9}
+  .foot-bottom{padding-top:16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#8f7a66}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1180px){
+    .layout{grid-template-columns:172px minmax(0,1fr) 240px;gap:20px}
+  }
+  @media (max-width:1024px){
+    .layout{grid-template-columns:minmax(0,1fr) 260px}
+    .channel-bar{position:static;grid-column:1 / -1}
+    .channel-bar .panel{padding:0}
+    .channel-list{display:flex;flex-wrap:wrap;gap:4px;padding:8px}
+    .channel-list li{flex:0 0 auto}
+    .channel-list a{padding:6px 11px;border:1px solid var(--line);border-radius:99px;font-size:13px}
+    .channel-list .cnt{background:transparent;padding:0}
+    .hero-in{grid-template-columns:1fr;gap:26px;padding:34px 20px 32px}
+    .stage-art{max-width:520px}
+    .foot-top{grid-template-columns:1fr}
+  }
+  @media (max-width:860px){
+    nav.main{display:none}
+    .search input{width:150px}
+    .search input:focus{width:170px}
+  }
+  @media (max-width:740px){
+    :root{--head-h:58px;--notice-h:38px}
+    .layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:18px 0 30px}
+    .side{position:static}
+    .head-in{gap:10px;padding:0 14px}
+    .brand-sub{display:none}
+    .brand-name{font-size:15px}
+    .brand svg{width:32px;height:32px}
+    .head-actions .btn-ghost{display:none}
+    .search input{width:120px}
+    .search input:focus{width:140px}
+    .search-feedback{width:250px;right:-40px}
+    .wrap{padding:0 14px}
+    .block{padding:18px 15px}
+    .block-hd h2{font-size:18px}
+    .news-list li{grid-template-columns:48px minmax(0,1fr);gap:10px}
+    .news-list .pill{display:none}
+    .cards{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+    .comments{grid-template-columns:1fr}
+    .infos{grid-template-columns:1fr}
+    .notice-in{padding:0 12px;font-size:12.5px}
+    .notice-link{display:none}
+    .hero h1 span{letter-spacing:2px}
+    .foot-cols{grid-template-columns:1fr 1fr}
+    details.faq .ans{padding-left:15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="region" aria-label="最新演出公告">
+  <div class="notice-in">
+    <span class="notice-tag">最新</span>
+    <span class="notice-text">本周新增 <b>7 场</b> 巡演档期：长葛石固镇庙会专场 12 月 6 日开锣，襄城颍阳镇寿宴场已排至 12 月 11 日。</span>
+    <a class="notice-link" href="#updates">查看全部档期</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="许昌农村大棚歌舞团 首页">
+      <svg viewBox="0 0 64 64" role="img" aria-label="大棚舞台图形标志">
+        <rect x="4" y="26" width="56" height="30" rx="6" fill="#8c1a14"/>
+        <path d="M4 30 Q32 2 60 30" fill="none" stroke="#d99a2b" stroke-width="4"/>
+        <path d="M14 56 V34 Q32 20 50 34 V56" fill="none" stroke="#f6e3bd" stroke-width="3"/>
+        <circle cx="32" cy="42" r="5" fill="#d99a2b"/>
+        <path d="M20 56h24" stroke="#f6e3bd" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">许昌农村大棚歌舞团</span>
+        <span class="brand-sub">乡村舞台 · 豫中巡演</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="主导航">
+      <a href="#overview">团体概况</a>
+      <a href="#featured">精选节目</a>
+      <a href="#updates">巡演动态</a>
+      <a href="#category">节目分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观演指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">乡亲点评</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search">
+        <label for="siteSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">站内查找节目</label>
+        <input id="siteSearch" type="search" placeholder="查节目 / 村镇 / 档期" autocomplete="off">
+        <button type="button" id="searchBtn" aria-label="查找">🔍</button>
+        <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+      </div>
+      <a class="btn btn-primary" href="#booking">预约演出</a>
+      <a class="btn btn-ghost" href="#updates">档期表</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="kicker">豫中乡镇 · 红白喜事 · 庙会节庆</span>
+      <h1>许昌农村大棚歌舞团<span>一台棚，一村人，一场热闹</span></h1>
+      <p class="lead">搭棚、拉灯、开嗓，从长葛到襄城，从禹州到鄢陵。我们常年跑村镇庙会、寿宴、喜事与开业庆典，节目涵盖豫剧选段、河南坠子、方言小品、民间绝活与歌舞串烧，可按主家要求配单、配时长、配乐队。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#featured">看精选节目单</a>
+        <a class="btn btn-ghost" href="#booking">咨询档期与价格</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>16 年</b><small>跑乡镇演出</small></div>
+        <div><b>24 人</b><small>常驻演职员</small></div>
+        <div><b>380+</b><small>年度场次</small></div>
+        <div><b>6 县区</b><small>覆盖范围</small></div>
+      </div>
+    </div>
+    <div class="stage-art">
+      <svg viewBox="0 0 520 380" role="img" aria-label="乡村大棚舞台夜景插画：红棚布、灯串、台下观众板凳">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3a0d08"/><stop offset="1" stop-color="#6b120b"/>
+          </linearGradient>
+          <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#c8302a"/><stop offset="1" stop-color="#8c1a14"/>
+          </linearGradient>
+          <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="520" height="380" fill="url(#sky)"/>
+        <g opacity=".55" fill="#fff2d8">
+          <circle cx="60" cy="40" r="1.6"/><circle cx="140" cy="24" r="1.2"/><circle cx="240" cy="46" r="1.4"/>
+          <circle cx="330" cy="26" r="1.1"/><circle cx="430" cy="50" r="1.5"/><circle cx="480" cy="22" r="1.2"/>
+        </g>
+        <!-- 棚架 -->
+        <path d="M40 300 L40 130 Q260 40 480 130 L480 300" fill="none" stroke="#e8c79a" stroke-width="5" opacity=".8"/>
+        <path d="M40 130 Q260 40 480 130 L480 176 Q260 86 40 176 Z" fill="url(#cloth)" opacity=".92"/>
+        <path d="M40 176 Q260 86 480 176" fill="none" stroke="#d99a2b" stroke-width="3"/>
+        <!-- 侧幕 -->
+        <path d="M42 176 L42 300 L96 300 L96 208 Q70 194 42 176 Z" fill="#8c1a14"/>
+        <path d="M478 176 L478 300 L424 300 L424 208 Q450 194 478 176 Z" fill="#8c1a14"/>
+        <!-- 台面 -->
+        <rect x="40" y="286" width="440" height="16" rx="4" fill="#5c2a12"/>
+        <rect x="60" y="302" width="400" height="10" rx="4" fill="#3a1a0a"/>
+        <!-- 灯串 -->
+        <g>
+          <circle cx="120" cy="132" r="20" fill="url(#lamp)"/>
+          <circle cx="120" cy="132" r="5" fill="#ffe9a8"/>
+          <circle cx="200" cy="112" r="22" fill="url(#lamp)"/>
+          <circle cx="200" cy="112" r="5.5" fill="#ffe9a8"/>
+          <circle cx="280" cy="106" r="22" fill="url(#lamp)"/>
+          <circle cx="280" cy="106" r="5.5" fill="#ffe9a8"/>
+          <circle cx="360" cy="116" r="21" fill="url(#lamp)"/>
+          <circle cx="360" cy="116" r="5" fill="#ffe9a8"/>
+          <circle cx="430" cy="136" r="18" fill="url(#lamp)"/>
+          <circle cx="430" cy="136" r="4.5" fill="#ffe9a8"/>
+        </g>
+        <!-- 演员剪影 -->
+        <g fill="#2a0a06">
+          <ellipse cx="228" cy="236" rx="16" ry="20"/>
+          <rect x="214" y="252" width="28" height="34" rx="6"/>
+          <ellipse cx="284" cy="242" rx="14" ry="18"/>
+          <rect x="272" y="256" width="24" height="30" rx="6"/>
+        </g>
+        <!-- 观众板凳 -->
+        <g fill="#3a1a0a" opacity=".95">
+          <rect x="70" y="322" width="90" height="8" rx="4"/>
+          <rect x="200" y="322" width="110" height="8" rx="4"/>
+          <rect x="350" y="322" width="100" height="8" rx="4"/>
+        </g>
+        <g fill="#1e0803" opacity=".9">
+          <circle cx="96" cy="312" r="9"/><circle cx="130" cy="314" r="8"/><circle cx="228" cy="312" r="9"/>
+          <circle cx="262" cy="314" r="8"/><circle cx="296" cy="312" r="9"/><circle cx="378" cy="314" r="8"/>
+          <circle cx="412" cy="312" r="9"/>
+        </g>
+        <rect x="70" y="330" width="90" height="26" fill="#2a120a"/>
+        <rect x="200" y="330" width="110" height="26" fill="#2a120a"/>
+        <rect x="350" y="330" width="100" height="26" fill="#2a120a"/>
+        <text x="260" y="356" text-anchor="middle" font-size="13" fill="#f6e3bd" font-family="sans-serif" letter-spacing="3">乡 村 大 棚 舞 台</text>
+      </svg>
+      <span class="badge">演出实景示意 · 长葛石固庙会</span>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏布局 -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="channel-bar" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-h"><h2>演出频道</h2><span class="dot"></span></div>
+        <ul class="channel-list">
+          <li><a href="#category">豫剧选段 <span class="cnt">12</span></a></li>
+          <li><a href="#category">河南坠子 <span class="cnt">8</span></a></li>
+          <li><a href="#category">方言小品 <span class="cnt">15</span></a></li>
+          <li><a href="#category">民间绝活 <span class="cnt">6</span></a></li>
+          <li><a href="#category">歌舞串烧 <span class="cnt">20</span></a></li>
+          <li><a href="#category">器乐吹打 <span class="cnt">9</span></a></li>
+          <li><a href="#category">喜事专场 <span class="cnt">18</span></a></li>
+          <li><a href="#category">白事哀乐 <span class="cnt">11</span></a></li>
+          <li><a href="#category">庙会开棚 <span class="cnt">7</span></a></li>
+          <li><a href="#updates">巡演排期 <span class="cnt">新</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 中主内容 -->
+    <main class="main-col">
+
+      <!-- 1 主题领域概览 -->
+      <section class="block overview" id="overview">
+        <div class="block-hd">
+          <div>
+            <h2>团体概况与演出方向</h2>
+            <div class="desc">先说清楚这是什么样的一台戏，再谈哪一场合你家的事</div>
+          </div>
+        </div>
+        <p>许昌农村大棚歌舞团是一支扎在乡镇的民间演出团体，主要接红白喜事、庙会开棚、寿宴、开业庆典和村里自办的节庆演出。所谓“大棚”，指的是在村口空地、场院、庙前搭起桁架棚布，接上发电机和灯串，就地成台——观众自带板凳，台上台下只隔几步。</p>
+        <p>节目方向大致分四路：一是戏曲类，以豫剧选段为主，兼有曲剧、越调与河南坠子，常见的有《朝阳沟》《穆桂英挂帅》《卷席筒》等折子；二是语言类，方言小品和快板顺口溜，取材于农村彩礼、养老、邻里纠纷这类身边事；三是技艺类，变脸、喷火、顶碗、魔术和杂耍穿插；四是歌舞类，民族舞、广场舞改编、流行歌串烧负责热场和收尾。红事讲究热闹喜庆，白事讲究庄重哀戚，同一班人换曲目、换服装、换节奏，这是乡镇演出最见功夫的地方。</p>
+        <p>近期值得留意的有几类：喜事场里“戏曲+小品+互动”的三段式配单最受欢迎；庙会开棚开始流行连演三天，第一天以歌舞暖场、第二天上正戏、第三天做绝活专场；白事场则更多要求哀乐吹打与追思环节结合，减少高音量曲目。下面几栏按节目、档期、分类、问答依次展开。</p>
+        <div class="facts">
+          <div class="fact"><b>豫剧选段</b><small>最常被点名的节目类型</small></div>
+          <div class="fact"><b>2—6 小时</b><small>常见演出时长区间</small></div>
+          <div class="fact"><b>4—12 人</b><small>按场次灵活组队</small></div>
+          <div class="fact"><b>提前 3—7 天</b><small>建议预约档期</small></div>
+        </div>
+      </section>
+
+      <!-- 2 精选节目 -->
+      <section class="block" id="featured">
+        <div class="block-hd">
+          <div>
+            <h2>精选节目单</h2>
+            <div class="desc">常被主家点名的十个节目，含类型、看点与热度参考</div>
+          </div>
+          <a class="more" href="#booking">整场配单 →</a>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yuju-chaoyanggou21/400/300" width="400" height="300" loading="lazy" alt="豫剧朝阳沟选段舞台演出场景">
+              <span class="type">豫剧选段</span><span class="heat">热度 98</span>
+            </div>
+            <div class="body">
+              <h3>《朝阳沟》银环下山选段</h3>
+              <p class="point">豫剧现代戏里传唱最广的一段，中老年观众几乎人人会哼。唱腔明亮、情节轻松，适合喜事开场稳住场子。</p>
+              <div class="tags"><span class="tag">现代戏</span><span class="tag gold">喜事常点</span><span class="tag green">20 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yuju-muguiying34/400/300" width="400" height="300" loading="lazy" alt="豫剧穆桂英挂帅帅旦扮相演出">
+              <span class="type">豫剧选段</span><span class="heat">热度 95</span>
+            </div>
+            <div class="body">
+              <h3>《穆桂英挂帅》辕门外三声炮</h3>
+              <p class="point">帅旦重头戏，靠旗、翎子、开打一套齐全，视觉冲击强。庙会开棚和寿宴场最常被点名。</p>
+              <div class="tags"><span class="tag">帅旦</span><span class="tag gold">武戏</span><span class="tag green">25 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/quju-juanxitong08/400/300" width="400" height="300" loading="lazy" alt="曲剧卷席筒丑角扮相演出">
+              <span class="type">曲剧选段</span><span class="heat">热度 91</span>
+            </div>
+            <div class="body">
+              <h3>《卷席筒》小仓娃我离了登封小县</h3>
+              <p class="point">丑角唱段，带哭腔又带诙谐，情绪起伏大。适合中年观众多的场子，常作压轴前的过渡。</p>
+              <div class="tags"><span class="tag">丑角</span><span class="tag">悲喜剧</span><span class="tag green">18 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/zhuizi-duanzi16/400/300" width="400" height="300" loading="lazy" alt="河南坠子艺人手持坠胡演唱">
+              <span class="type">河南坠子</span><span class="heat">热度 87</span>
+            </div>
+            <div class="body">
+              <h3>河南坠子《小两口争灯》</h3>
+              <p class="point">一人一坠胡，说唱结合，方言味重。老人爱听，年轻观众当新鲜，适合中场休息后拉回注意力。</p>
+              <div class="tags"><span class="tag">说唱</span><span class="tag gold">方言</span><span class="tag green">15 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/xiaopin-caili42/400/300" width="400" height="300" loading="lazy" alt="方言小品彩礼风波舞台演出">
+              <span class="type">方言小品</span><span class="heat">热度 93</span>
+            </div>
+            <div class="body">
+              <h3>小品《彩礼风波》</h3>
+              <p class="point">写农村婚事里的彩礼拉锯，笑点密、结尾落到“过日子靠人”。喜事场慎用，村里联欢最合适。</p>
+              <div class="tags"><span class="tag">农村题材</span><span class="tag">三人戏</span><span class="tag green">22 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/xiaopin-yanglao27/400/300" width="400" height="300" loading="lazy" alt="方言小品养老风波舞台演出">
+              <span class="type">方言小品</span><span class="heat">热度 89</span>
+            </div>
+            <div class="body">
+              <h3>小品《养老风波》</h3>
+              <p class="point">兄弟俩为赡养老人推诿，闹到村委调解。台词接地气，常被村里请去演给晚辈看。</p>
+              <div class="tags"><span class="tag">家庭伦理</span><span class="tag">四人戏</span><span class="tag green">25 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/juehuo-bianlian05/400/300" width="400" height="300" loading="lazy" alt="川剧变脸演员台上变脸瞬间">
+              <span class="type">民间绝活</span><span class="heat">热度 96</span>
+            </div>
+            <div class="body">
+              <h3>川剧变脸 + 喷火</h3>
+              <p class="point">不挑观众年龄，孩子看得最起劲。喷火需场地空旷、远离棚布，露天场院比室内更合适。</p>
+              <div class="tags"><span class="tag">变脸</span><span class="tag gold">喷火</span><span class="tag green">12 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/juehuo-dingwan39/400/300" width="400" height="300" loading="lazy" alt="顶碗杂技演员头顶瓷碗表演">
+              <span class="type">民间绝活</span><span class="heat">热度 84</span>
+            </div>
+            <div class="body">
+              <h3>顶碗与蹬技</h3>
+              <p class="point">传统杂技，讲究稳与巧，适合穿插在歌舞之间做节奏缓冲，也常用于寿宴祝寿环节。</p>
+              <div class="tags"><span class="tag">杂技</span><span class="tag">寿宴</span><span class="tag green">10 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/gewu-chuanxhao12/400/300" width="400" height="300" loading="lazy" alt="乡村舞台歌舞串烧群舞演出">
+              <span class="type">歌舞串烧</span><span class="heat">热度 90</span>
+            </div>
+            <div class="body">
+              <h3>开场群舞 + 流行歌串烧</h3>
+              <p class="point">负责开棚热场和结束散场，曲目按主家年龄层调。喜事多用红歌与喜庆舞曲，庙会用节奏强的。</p>
+              <div class="tags"><span class="tag">群舞</span><span class="tag">热场</span><span class="tag green">30 分钟</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/qiyue-chuida14/400/300" width="400" height="300" loading="lazy" alt="唢呐吹打乐队红白事演奏">
+              <span class="type">器乐吹打</span><span class="heat">热度 92</span>
+            </div>
+            <div class="body">
+              <h3>唢呐吹打《百鸟朝凤》</h3>
+              <p class="point">唢呐一响，全村都知道有事。红事用欢调，白事改哀调，同一支曲子两种演法是老规矩。</p>
+              <div class="tags"><span class="tag">唢呐</span><span class="tag gold">红白通用</span><span class="tag green">15 分钟</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-hd">
+          <div>
+            <h2>巡演动态与最新档期</h2>
+            <div class="desc">近期排期、曲目调整与现场消息，均以本团实际安排为准</div>
+          </div>
+          <span class="more" style="color:var(--ink-3);font-weight:500">更新于 12 月 3 日</span>
+        </div>
+        <ul class="news-list">
+          <li>
+            <span class="date">12/06<small>周五</small></span>
+            <span><a class="t" href="#booking">长葛石固镇庙会开棚专场</a><span class="s">连演三天首场，歌舞暖场 + 豫剧《穆桂英挂帅》</span></span>
+            <span class="pill">庙会</span>
+          </li>
+          <li>
+            <span class="date">12/07<small>周六</small></span>
+            <span><a class="t" href="#featured">禹州火龙镇寿宴场</a><span class="s">新增顶碗祝寿环节，主家要求加演《朝阳沟》选段</span></span>
+            <span class="pill">寿宴</span>
+          </li>
+          <li>
+            <span class="date">12/08<small>周日</small></span>
+            <span><a class="t" href="#featured">襄城颍阳镇喜事专场</a><span class="s">三段式配单：戏曲 + 小品 + 互动，唢呐开场</span></span>
+            <span class="pill">喜事</span>
+          </li>
+          <li>
+            <span class="date">12/09<small>周一</small></span>
+            <span><a class="t" href="#deep">方言小品《彩礼风波》台词更新</a><span class="s">加入本地新梗，压缩至 20 分钟，节奏更紧</span></span>
+            <span class="pill">曲目</span>
+          </li>
+          <li>
+            <span class="date">12/10<small>周二</small></span>
+            <span><a class="t" href="#booking">鄢陵陈化店镇白事吹打场</a><span class="s">哀乐吹打 + 追思环节，全场控制音量，不接歌舞</span></span>
+            <span class="pill">白事</span>
+          </li>
+          <li>
+            <span class="date">12/11<small>周三</small></span>
+            <span><a class="t" href="#booking">襄城颍阳镇加场（已满档）</a><span class="s">主家追加一场夜场，需另组二队，档期已排满</span></span>
+            <span class="pill">已满</span>
+          </li>
+          <li>
+            <span class="date">12/13<small>周五</small></span>
+            <span><a class="t" href="#featured">长葛大周镇开业庆典</a><span class="s">变脸喷火 + 歌舞串烧，场地为临街空地，需报备用火</span></span>
+            <span class="pill">庆典</span>
+          </li>
+          <li>
+            <span class="date">12/15<small>周日</small></span>
+            <span><a class="t" href="#deep">新增河南坠子《小两口争灯》</a><span class="s">由团里老艺人带徒上阵，作为中场节目试演</span></span>
+            <span class="pill">曲目</span>
+          </li>
+          <li>
+            <span class="date">12/18<small>周三</small></span>
+            <span><a class="t" href="#booking">禹州神垕镇庙会夜场</a><span class="s">灯串加装两组，绝活专场，含变脸、顶碗、魔术</span></span>
+            <span class="pill">庙会</span>
+          </li>
+          <li>
+            <span class="date">12/22<small>周日</small></span>
+            <span><a class="t" href="#booking">建安区乡村联欢晚会</a><span class="s">村里自办，需配合村委节目单，演出时长 2 小时</span></span>
+            <span class="pill">联欢</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 + 筛选 -->
+      <section class="block" id="category">
+        <div class="block-hd">
+          <div>
+            <h2>节目分类</h2>
+            <div class="desc">按类型筛选下方精选节目，点一次选中，再点取消</div>
+          </div>
+        </div>
+        <p class="filter-note">分类名称对应台上实际演的类别，不是抽象标签。选一个看看有哪些常演节目。</p>
+        <div class="cat-grid" id="catGrid">
+          <button class="cat-btn" type="button" data-cat="豫剧选段" aria-pressed="false"><b>豫剧选段</b><small>折子戏 · 清唱</small></button>
+          <button class="cat-btn" type="button" data-cat="河南坠子" aria-pressed="false"><b>河南坠子</b><small>说唱 · 坠胡</small></button>
+          <button class="cat-btn" type="button" data-cat="方言小品" aria-pressed="false"><b>方言小品</b><small>农村题材</small></button>
+          <button class="cat-btn" type="button" data-cat="民间绝活" aria-pressed="false"><b>民间绝活</b><small>变脸 · 杂技</small></button>
+          <button class="cat-btn" type="button" data-cat="歌舞串烧" aria-pressed="false"><b>歌舞串烧</b><small>热场 · 收尾</small></button>
+          <button class="cat-btn" type="button" data-cat="器乐吹打" aria-pressed="false"><b>器乐吹打</b><small>唢呐 · 锣鼓</small></button>
+          <button class="cat-btn" type="button" data-cat="曲剧选段" aria-pressed="false"><b>曲剧选段</b><small>丑角 · 悲喜</small></button>
+          <button class="cat-btn" type="button" data-cat="全部" aria-pressed="false"><b>全部节目</b><small>恢复完整列表</small></button>
+        </div>
+        <div class="filter-result" id="filterResult" aria-live="polite">当前显示全部 10 个精选节目。</div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block deep" id="deep">
+        <div class="block-hd">
+          <div>
+            <h2>深度解析：一台乡镇大棚戏怎么才算好</h2>
+            <div class="desc">从节目结构、场合匹配到现场判断，说些能拿去用的标准</div>
+          </div>
+        </div>
+        <p>乡镇演出不比剧院，观众站着坐着、来来回回，孩子满场跑，音响还常常跟风打架。判断一台大棚戏好不好，不能只看演员嗓子亮不亮，得看它有没有把一村人的注意力拢住。</p>
+        <h3>红事与白事，是两套完全不同的节目逻辑</h3>
+        <p>喜事场的核心是“热”和“吉”。开场必须用唢呐或群舞把气氛拉起来，中段上豫剧喜庆折子，穿插方言小品逗笑，结尾用互动或合唱收人。忌讳的是中途唱悲调、演丧事段子，哪怕唱功再好也会被主家皱眉。白事场反过来，讲究“稳”和“敬”，唢呐改哀调，歌舞基本不上，小品一律不演，追思环节要留出安静时间。同一个团能在两种场子间切换自如，才算成熟。</p>
+        <h3>节目顺序比单个节目更重要</h3>
+        <p>常见失误是把最拿手的绝活放在第一个。观众刚落座、还在寒暄，注意力没集中，喷火变脸的效果要打折扣。比较稳妥的结构是：</p>
+        <ul>
+          <li><b>热场（10—15 分钟）：</b>群舞或唢呐，先把人从四面八方吸引到台前。</li>
+          <li><b>正戏（40—60 分钟）：</b>豫剧或曲剧折子，观众坐定了才听得进去。</li>
+          <li><b>缓冲（15—20 分钟）：</b>河南坠子、快板，降低音量，让人歇口气。</li>
+          <li><b>高潮（10—15 分钟）：</b>变脸、喷火、顶碗，放在人最多的时候。</li>
+          <li><b>收尾（15—20 分钟）：</b>小品或合唱，笑着散场。</li>
+        </ul>
+        <h3>现场硬件决定节目能不能落地</h3>
+        <p>露天场院要防风，棚布固定不牢，变脸用的披风会被吹翻；喷火要求周围三米内没有可燃物，靠棚布太近必须改节目；村里电压不稳，音响和灯光同时开容易跳闸，得提前问清是否自带发电机。这些不是细节，是能不能演的问题。</p>
+        <h3>价格高低不等于好看</h3>
+        <p>同样报价，有的团人多但节目散，有的团人少但结构紧。判断办法很朴素：问清节目单有几段、每段多长、有没有互动、遇到下雨怎么改。能把这些说清楚的团，通常现场也靠谱。许昌农村大棚歌舞团接单时会给一份分段配单，主家可以按自家场子删改。</p>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-hd">
+          <div>
+            <h2>观演与约演指南</h2>
+            <div class="desc">第一次请团或第一次看大棚戏，按这个顺序判断就行</div>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <div class="no"></div>
+            <div><b>先定场合，再定节目</b><span>喜事、寿宴、庙会、白事四类场子的节目逻辑完全不同。先告诉团里是哪种事、大概多少人、场地在院里还是村口空地。</span></div>
+          </li>
+          <li>
+            <div class="no"></div>
+            <div><b>确认时长与段数</b><span>两小时和四小时的配单差别很大。问清含几段戏曲、几段小品、绝活上不上，别只看总时长。</span></div>
+          </li>
+          <li>
+            <div class="no"></div>
+            <div><b>看演员人数与分工</b><span>四人队和十二人队能演的节目不一样。白事吹打至少要有唢呐、锣鼓、笙三路；喜事要有能撑正戏的角儿。</span></div>
+          </li>
+          <li>
+            <div class="no"></div>
+            <div><b>问清硬件与用电</b><span>音响、灯串、发电机谁出，电压够不够，下雨有没有备用方案。露天场子这些比节目还关键。</span></div>
+          </li>
+          <li>
+            <div class="no"></div>
+            <div><b>第一次看，从豫剧折子和方言小品入手</b><span>这两类门槛最低、方言亲切，最能判断一个团的功底和台风。</span></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-hd">
+          <div>
+            <h2>常见问题</h2>
+            <div class="desc">约演前最常被问到的六个问题</div>
+          </div>
+        </div>
+        <details class="faq">
+          <summary>许昌农村大棚歌舞团一般提前多久预约？</summary>
+          <div class="ans">平常日子提前 3—7 天比较稳妥；农历腊月、正月和庙会集中的月份，热门村镇要提前半个月以上。白事场时间紧，团里会尽量调二队，但要看当天有没有空档。</div>
+        </details>
+        <details class="faq">
+          <summary>喜事场和白事场的节目有什么区别？</summary>
+          <div class="ans">喜事场以唢呐欢调、豫剧喜庆折子、方言小品和互动为主，讲究热闹；白事场以哀乐吹打、追思环节为主，不演小品、不上欢快歌舞，音量也压低。同一个团两套配单，服装和曲目都换。</div>
+        </details>
+        <details class="faq">
+          <summary>一场演出通常多长时间、几个人？</summary>
+          <div class="ans">常见是 2—4 小时，庙会连演可到 6 小时分上下半场。人数按场次定，小型喜事 4—6 人即可，含正戏和绝活的完整场一般 10—12 人，白事吹打 5—8 人。</div>
+        </details>
+        <details class="faq">
+          <summary>第一次看大棚戏，从哪个节目开始比较好？</summary>
+          <div class="ans">建议从豫剧《朝阳沟》选段或方言小品入手，唱腔熟悉、方言亲切，容易跟上。想看绝活就等中后段的变脸喷火，那是全场注意力最集中的时候。</div>
+        </details>
+        <details class="faq">
+          <summary>下雨或者场地电压不稳怎么办？</summary>
+          <div class="ans">露天场遇雨一般有两种处理：改到院内或堂屋缩小规模，或顺延到次日。电压不稳的村子建议团里自带发电机，音响和灯光分路供电，避免同时启动跳闸。</div>
+        </details>
+        <details class="faq">
+          <summary>喷火、变脸这类绝活对场地有什么要求？</summary>
+          <div class="ans">喷火要求周围三米内无可燃物，远离棚布和草垛，最好在空旷场院；变脸对场地要求低，但风大的露天场要固定披风。临街开业场用火需提前向村里报备。</div>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-hd">
+          <div>
+            <h2>乡亲点评</h2>
+            <div class="desc">来自各村看过戏的人，好坏都说</div>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av">王</span><span class="nm">王庄老李</span><span class="st">★★★★★</span></div><p>上个月俺村庙会请的，唢呐一响人就围上来了，《穆桂英挂帅》那身靠旗真精神。</p></div>
+          <div class="cmt"><div class="who"><span class="av">张</span><span class="nm">张婶爱听戏</span><span class="st">★★★★★</span></div><p>《朝阳沟》唱得中，银环下山那段俺跟着哼了一路。就是音响有点炸耳朵。</p></div>
+          <div class="cmt"><div class="who"><span class="av">赵</span><span class="nm">赵家二小子</span><span class="st">★★★★☆</span></div><p>变脸喷火孩子看得直拍手，就是喷火那下离棚布有点近，看着捏把汗。</p></div>
+          <div class="cmt"><div class="who"><span class="av">刘</span><span class="nm">刘集刘大哥</span><span class="st">★★★★☆</span></div><p>小品《彩礼风波》演的就是俺们这儿的事，笑完还有点不是滋味。</p></div>
+          <div class="cmt"><div class="who"><span class="av">陈</span><span class="nm">陈记杂货铺</span><span class="st">★★★☆☆</span></div><p>开业那天人来得少，前半场歌舞有点冷，后面绝活上来才好。配单还得看场子。</p></div>
+          <div class="cmt"><div class="who"><span class="av">孙</span><span class="nm">孙大爷听坠子</span><span class="st">★★★★★</span></div><p>河南坠子《小两口争灯》是老味儿，年轻娃儿也听得住，这个得留住。</p></div>
+          <div class="cmt"><div class="who"><span class="av">周</span><span class="nm">周庄周姐</span><span class="st">★★★★☆</span></div><p>俺爹过寿请的顶碗祝寿，老人高兴得不行，就是时间短了点，十分钟一晃就完。</p></div>
+          <div class="cmt"><div class="who"><span class="av">吴</span><span class="nm">吴会计</span><span class="st">★★★★☆</span></div><p>白事场办得稳当，哀乐没乱吹，追思那会儿全场都静下来了，这个分寸拿得好。</p></div>
+          <div class="cmt"><div class="who"><span class="av">郑</span><span class="nm">郑家小院</span><span class="st">★★★☆☆</span></div><p>节目是不错，就是夜场灯光偏暗，后排看不太清脸，建议多拉两组灯串。</p></div>
+          <div class="cmt"><div class="who"><span class="av">冯</span><span class="nm">冯楼冯叔</span><span class="st">★★★★★</span></div><p>《卷席筒》小仓娃那段唱得人心里发酸，丑角能演成这样不容易。</p></div>
+          <div class="cmt"><div class="who"><span class="av">韩</span><span class="nm">韩家媳妇</span><span class="st">★★★★☆</span></div><p>喜事那天段子接得紧，没冷场。就是小品里彩礼的话，婆婆听了脸色变了变。</p></div>
+          <div class="cmt"><div class="who"><span class="av">杨</span><span class="nm">杨树底下老张</span><span class="st">★★★★☆</span></div><p>连演三天庙会，第二天正戏最扎实，第三天绝活专场人最多，安排得有讲究。</p></div>
+          <div class="cmt"><div class="who"><span class="av">许</span><span class="nm">许昌跑运输的</span><span class="st">★★★★☆</span></div><p>路过石固镇看的，棚搭得利索，散场撤得也快，不耽误第二天出车。</p></div>
+          <div class="cmt"><div class="who"><span class="av">何</span><span class="nm">何庄何老师</span><span class="st">★★★☆☆</span></div><p>整体可以，曲剧折子偏少，希望多排两段，老观众还是爱听戏。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-hd">
+          <div>
+            <h2>乡村演出资讯</h2>
+            <div class="desc">近期与乡镇演出相关的具体动态</div>
+          </div>
+        </div>
+        <div class="infos">
+          <article class="info">
+            <img src="https://picsum.photos/seed/miaohui-shibu61/600/400" width="600" height="400" loading="lazy" alt="石固镇庙会大棚舞台现场">
+            <div class="ib"><span class="d">2026-12-02</span><h3>石固镇庙会连演三天成惯例</h3><p>今年起改为首日暖场、次日正戏、末日绝活专场，观众留存明显提高。</p></div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/xiaopin-taici73/600/400" width="600" height="400" loading="lazy" alt="方言小品排练现场">
+            <div class="ib"><span class="d">2026-11-28</span><h3>方言小品转向短时长、强节奏</h3><p>多个团把 30 分钟小品压到 20 分钟以内，笑点前置，适配露天观众流动。</p></div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/biaoyan-yonghuo28/600/400" width="600" height="400" loading="lazy" alt="喷火表演用火安全演示">
+            <div class="ib"><span class="d">2026-11-24</span><h3>喷火表演用火报备趋严</h3><p>临街开业场需提前向村里报备，远离棚布与草垛，三米安全距离成硬要求。</p></div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/zhuizi-laoyiren45/600/400" width="600" height="400" loading="lazy" alt="河南坠子老艺人带徒演唱">
+            <div class="ib"><span class="d">2026-11-19</span><h3>河南坠子老艺人带徒上台</h3><p>多名老艺人以中场试演方式带徒，年轻观众对说唱形式的接受度上升。</p></div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/fadianji-dianya52/600/400" width="600" height="400" loading="lazy" alt="乡村演出移动发电机供电场景">
+            <div class="ib"><span class="d">2026-11-15</span><h3>村里电压不稳，自带发电机增多</h3><p>音响与灯光分路供电成常见做法，减少同时启动跳闸的风险。</p></div>
+          </article>
+          <article class="info">
+            <img src="https://picsum.photos/seed/baiye-aijiao17/600/400" width="600" height="400" loading="lazy" alt="白事吹打乐队演奏哀乐">
+            <div class="ib"><span class="d">2026-11-10</span><h3>白事场吹打要求更重分寸</h3><p>多地反映追思环节需留安静时间，高音量曲目减少，吹打队配置趋于精简。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-hd">
+          <div>
+            <h2>相关推荐</h2>
+            <div class="desc">从常演节目延伸到相关方向，方便继续找</div>
+          </div>
+        </div>
+        <div class="rel-tags">
+          <a href="#featured">豫剧《朝阳沟》折子<span>现代戏</span></a>
+          <a href="#featured">越调《收姜维》<span>三国戏</span></a>
+          <a href="#featured">曲剧《卷席筒》<span>丑角戏</span></a>
+          <a href="#featured">河南坠子《借髢髢》<span>传统段子</span></a>
+          <a href="#featured">快板《说村规》<span>语言类</span></a>
+          <a href="#deep">庙会开棚三天配单<span>排期</span></a>
+          <a href="#deep">白事吹打曲目选择<span>场合</span></a>
+          <a href="#booking">寿宴祝寿环节设计<span>定制</span></a>
+        </div>
+      </section>
+
+      <!-- 11 热门榜单 -->
+      <section class="block" id="ranking">
+        <div class="block-hd">
+          <div>
+            <h2>本季点演榜</h2>
+            <div class="desc">按近期主家点名次数排序，含平均演出时长</div>
+          </div>
+        </div>
+        <ol class="rank">
+          <li><span class="rk">1</span><span class="nm">豫剧《朝阳沟》银环下山<span class="mt">现代戏 · 喜事常点 · 20 分钟</span></span><span class="sc">98</span></li>
+          <li><span class="rk">2</span><span class="nm">川剧变脸 + 喷火<span class="mt">民间绝活 · 12 分钟</span></span><span class="sc">96</span></li>
+          <li><span class="rk">3</span><span class="nm">豫剧《穆桂英挂帅》辕门外<span class="mt">帅旦武戏 · 25 分钟</span></span><span class="sc">95</span></li>
+          <li><span class="rk">4</span><span class="nm">方言小品《彩礼风波》<span class="mt">农村题材 · 20 分钟</span></span><span class="sc">93</span></li>
+          <li><span class="rk">5</span><span class="nm">唢呐吹打《百鸟朝凤》<span class="mt">红白通用 · 15 分钟</span></span><span class="sc">92</span></li>
+          <li><span class="rk">6</span><span class="nm">曲剧《卷席筒》小仓娃<span class="mt">丑角悲喜剧 · 18 分钟</span></span><span class="sc">91</span></li>
+          <li><span class="rk">7</span><span class="nm">开场群舞 + 流行歌串烧<span class="mt">歌舞 · 30 分钟</span></span><span class="sc">90</span></li>
+          <li><span class="rk">8</span><span class="nm">方言小品《养老风波》<span class="mt">家庭伦理 · 25 分钟</span></span><span class="sc">89</span></li>
+        </ol>
+      </section>
+
+      <!-- 12 时间线 + 预约 -->
+      <section class="block" id="booking">
+        <div class="block-hd">
+          <div>
+            <h2>团队时间线与约演方式</h2>
+            <div class="desc">十六年怎么走过来的，以及现在怎么找我们</div>
+          </div>
+        </div>
+        <ul class="timeline">
+          <li><span class="ym">2010 年</span><b>从长葛一支唢呐班起家</b><span>最初只有五个人，跑红白事吹打，一辆三轮车装完全部家当。</span></li>
+          <li><span class="ym">2014 年</span><b>搭起第一顶专业棚布</b><span>开始接庙会开棚，节目从纯吹打扩展到戏曲折子与歌舞。</span></li>
+          <li><span class="ym">2018 年</span><b>方言小品成为招牌</b><span>《彩礼风波》在多个村镇连演，团里固定保留语言类节目。</span></li>
+          <li><span class="ym">2022 年</span><b>绝活专场成型</b><span>变脸、喷火、顶碗组合成 40 分钟专场，庙会末日压轴。</span></li>
+          <li><span class="ym">2026 年</span><b>覆盖许昌六县区</b><span>常驻 24 人，年度场次约 380 场，分一队二队同时跑。</span></li>
+        </ul>
+        <div style="margin-top:18px;background:var(--bg-2);border:1px solid #efe1cc;border-radius:var(--r-sm);padding:14px 16px;font-size:13.6px;color:var(--ink-2);line-height:1.9">
+          <b style="color:var(--red-deep)">约演请提供：</b>办事类型（喜事 / 寿宴 / 庙会 / 白事 / 开业）、日期与时段、场地位置与面积、预计观众人数、是否需要发电机与灯串、有无指定节目。信息给全，配单和报价能一次说清。档期以电话确认为准，页面所列排期随现场情况调整。
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右侧辅助栏 -->
+    <aside class="side" aria-label="辅助信息">
+      <div class="panel">
+        <div class="panel-h"><h2>本周热演</h2><span class="sub">按点名次数</span></div>
+        <div class="panel-body">
+          <ol class="hot-list">
+            <li><a href="#featured">《朝阳沟》银环下山</a></li>
+            <li><a href="#featured">变脸 + 喷火</a></li>
+            <li><a href="#featured">《穆桂英挂帅》辕门外</a></li>
+            <li><a href="#featured">小品《彩礼风波》</a></li>
+            <li><a href="#featured">唢呐《百鸟朝凤》</a></li>
+            <li><a href="#featured">《卷席筒》小仓娃</a></li>
+            <li><a href="#featured">河南坠子《小两口争灯》</a></li>
+            <li><a href="#featured">顶碗与蹬技</a></li>
+          </ol>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h2>出团信息</h2><span class="dot"></span></div>
+        <div class="panel-body">
+          <div class="kv"><span>常驻演职员</span><b>24 人</b></div>
+          <div class="kv"><span>覆盖县区</span><b>6 个</b></div>
+          <div class="kv"><span>年度场次</span><b>约 380 场</b></div>
+          <div class="kv"><span>最短演出</span><b>2 小时</b></div>
+          <div class="kv"><span>庙会连演</span><b>最多 3 天</b></div>
+        </div>
+        <div class="note">档期随现场情况调整，具体以电话确认为准。</div>
+      </div>
+      <div class="panel">
+        <div class="panel-h"><h2>近期档期</h2><span class="sub">12 月</span></div>
+        <div class="panel-body">
+          <div class="kv"><span>12/06 石固镇</span><b>庙会首场</b></div>
+          <div class="kv"><span>12/07 火龙镇</span><b>寿宴</b></div>
+          <div class="kv"><span>12/08 颍阳镇</span><b>喜事</b></div>
+          <div class="kv"><span>12/11 颍阳镇</span><b>已满档</b></div>
+          <div class="kv"><span>12/18 神垕镇</span><b>庙会夜场</b></div>
+        </div>
+        <div class="note"><a href="#updates" style="color:var(--red-deep);font-weight:700">查看全部巡演动态 →</a></div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-name">许昌农村大棚歌舞团</span>
+        <span class="brand-sub" style="letter-spacing:2px;font-size:11px">乡村舞台 · 豫中巡演</span>
+        <p>扎根乡镇的民间演出团体，承接红白喜事、庙会开棚、寿宴与开业庆典。节目含豫剧、曲剧、河南坠子、方言小品、民间绝活与歌舞吹打，可按主家要求配单。</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h4>节目</h4>
+          <ul>
+            <li><a href="#featured">豫剧选段</a></li>
+            <li><a href="#featured">河南坠子</a></li>
+            <li><a href="#featured">方言小品</a></li>
+            <li><a href="#featured">民间绝活</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>排期</h4>
+          <ul>
+            <li><a href="#updates">巡演动态</a></li>
+            <li><a href="#ranking">本季点演榜</a></li>
+            <li><a href="#news">乡村演出资讯</a></li>
+            <li><a href="#booking">约演方式</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>了解</h4>
+          <ul>
+            <li><a href="#overview">团体概况</a></li>
+            <li><a href="#deep">深度解析</a></li>
+            <li><a href="#guide">观演指南</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>页面所列节目、档期、热度与评论为运营示例信息，具体演出以现场安排为准。</span>
+      <span>© 2026 许昌农村大棚歌舞团 · 乡镇演出服务</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 分类筛选 ---------- */
+  var grid = document.getElementById('catGrid');
+  var result = document.getElementById('filterResult');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+
+  function cardCat(card){
+    var t = card.querySelector('.type');
+    return t ? t.textContent.trim() : '';
+  }
+
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (cat === '全部' || cat === '') ? true : cardCat(c) === cat;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(cat === '全部' || cat === ''){
+      result.innerHTML = '当前显示全部 <b>' + cards.length + '</b> 个精选节目。';
+    }else{
+      result.innerHTML = '已筛选「<b>' + cat + '</b>」，共 <b>' + shown + '</b> 个节目。' +
+        (shown === 0 ? ' 暂无可对应节目，可点“全部节目”恢复。' : '');
+    }
+  }
+
+  if(grid){
+    grid.addEventListener('click', function(e){
+      var btn = e.target.closest('.cat-btn');
+      if(!btn) return;
+      var cat = btn.getAttribute('data-cat');
+      var wasOn = btn.getAttribute('aria-pressed') === 'true';
+      Array.prototype.forEach.call(grid.querySelectorAll('.cat-btn'), function(b){
+        b.setAttribute('aria-pressed','false');
+      });
+      if(wasOn && cat !== '全部'){
+        applyFilter('全部');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        applyFilter(cat);
+      }
+    });
+  }
+
+  /* ---------- 站内查找 ---------- */
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var fb = document.getElementById('searchFeedback');
+
+  function collectIndex(){
+    var items = [];
+    document.querySelectorAll('main h2, main h3, main .faq summary, main .news-list .t, .hot-list a, .rel-tags a').forEach(function(el){
+      var txt = (el.textContent || '').replace(/\s+/g,' ').trim();
+      if(!txt) return;
+      var target = el.closest('section[id]');
+      var id = target ? target.id : '';
+      items.push({text:txt, id:id});
+    });
+    return items;
+  }
+  var INDEX = collectIndex();
+
+  function runSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){ fb.classList.remove('show'); fb.innerHTML=''; return; }
+    var hits = INDEX.filter(function(it){ return it.text.toLowerCase().indexOf(q) > -1; }).slice(0,6);
+    if(hits.length === 0){
+      fb.innerHTML = '没有找到与「<strong>' + escapeHtml(input.value) + '</strong>」相关的内容，换个词试试，比如“朝阳沟”“庙会”“彩礼”。';
+    }else{
+      var html = '找到 <strong>' + hits.length + '</strong> 条相关内容：';
+      hits.forEach(function(h){
+        html += '<a class="hit" href="#' + h.id + '">' + escapeHtml(h.text) + '</a>';
+      });
+      fb.innerHTML = html;
+    }
+    fb.classList.add('show');
+  }
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  if(btn) btn.addEventListener('click', runSearch);
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+      if(e.key === 'Escape'){ fb.classList.remove('show'); }
+    });
+    input.addEventListener('input', function(){ if(!input.value.trim()){ fb.classList.remove('show'); } });
+  }
+  document.addEventListener('click', function(e){
+    if(fb && fb.classList.contains('show')){
+      if(!e.target.closest('.search')) fb.classList.remove('show');
+    }
+  });
+  if(fb){
+    fb.addEventListener('click', function(e){
+      if(e.target.closest('.hit')) fb.classList.remove('show');
+    });
+  }
+})();
+</script>
+</body>
+                </html>
